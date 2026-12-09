@@ -1,0 +1,17 @@
+{
+  "name": "janta-em-dia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Janta em Dia - app de emagrecimento com notificações debochadas",
+  "scripts": {
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.0",
+    "@capacitor/core": "^7.4.0",
+    "@capacitor/local-notifications": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.0"
+  }
+}
